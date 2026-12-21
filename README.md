@@ -2,15 +2,6 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:141E30,100:243B55&height=200&section=header&animation=twinkling"/>
-
-<!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=while(alive)+%7B+code();+%7D;Eat();+Sleep();+Code();+Repeat();;01010100+01000101+01000011+01001000;Building+the+future+one+commit+at+a+time" />
-</a>
-
-<br/>
-
 <!-- CODING GIF -->
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="500"/>
 
